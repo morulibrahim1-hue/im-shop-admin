@@ -19,7 +19,7 @@ const categoriesBox = document.getElementById("categories");
   const back = document.getElementById('imGlobalBack');
   if (!back) return;
   const style = document.createElement('style');
-  style.textContent = '#imGlobalBack{position:fixed;top:10px;left:10px;z-index:900;border:0;border-radius:22px;background:#172033;color:#fff;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 3px 12px #0003;cursor:pointer}body{scroll-padding-top:60px}';
+  style.textContent = '#imGlobalBack{position:fixed;top:10px;right:10px;left:auto;z-index:900;border:0;border-radius:22px;background:#172033;color:#fff;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 3px 12px #0003;cursor:pointer}body{scroll-padding-top:60px}';
   document.head.appendChild(style);
   back.addEventListener('click', () => {
     const detail = document.getElementById('imProductDetailModal');
